@@ -104,4 +104,12 @@ margin: 30px auto;
     iframe {
         width: 100%;
     }
+	map {
+    margin-bottom: 0;
+}
+
+.map + p {
+    margin-top: 0;
+}
+
 }
