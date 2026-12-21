@@ -111,5 +111,10 @@ margin: 30px auto;
 .map + p {
     margin-top: 0;
 }
-
+@media (min-width: 769px) {
+    .map iframe {
+        height: 400px;
+    }
+}
+	
 }
