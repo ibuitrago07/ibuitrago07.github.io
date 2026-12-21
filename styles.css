@@ -104,17 +104,14 @@ margin: 30px auto;
     iframe {
         width: 100%;
     }
-	map {
+.map {
     margin-bottom: 0;
 }
 
 .map + p {
     margin-top: 0;
 }
-@media (min-width: 769px) {
-    .map iframe {
-        max-height: 300px;
-    }
-}
+
+
 	
 
