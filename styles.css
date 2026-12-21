@@ -113,6 +113,12 @@ margin: 30px auto;
     margin-top: 0;
 }
 
+/* Desktop margins */
+@media (min-width: 1024px) {
+	body [
+		margin-left: 20%; 
+		margin-right: 20%;
+	}
 }
 	
 
