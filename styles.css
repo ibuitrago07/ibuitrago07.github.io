@@ -116,8 +116,8 @@ margin: 30px auto;
 /* Desktop margins */
 @media (min-width: 1024px) {
 	body [
-		margin-left: 20%; 
-		margin-right: 20%;
+		margin-left: 25%; 
+		margin-right: 25%;
 	}
 }
 	
