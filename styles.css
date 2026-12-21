@@ -1,0 +1,107 @@
+h1 {
+
+font-size: 50px;
+font-weight: bold;
+text-align: center;
+line-height: 1.2;
+margin-bottom: 15px;
+
+}
+
+h2 {
+
+font-size: 25px;
+font-weight: normal;
+text-align: center;
+line-height: 1.4;
+margin-bottom: 25px;
+
+}
+
+
+
+body {
+	background-color: palegreen;
+	font-family: "Playfair Display", sans-serif;
+  padding: 20px;
+
+}
+
+
+/* Featured image */
+
+.article-image {
+  width: 500 px;
+  max-width:100%;
+  height: auto;
+  display: block;
+  text-align: center;
+  margin: 0 auto;
+}
+
+.map {
+width: 100%;
+max-width: 800px;
+margin: 30px auto;
+}
+
+/* Tablet responsiveness */
+
+@media (max-width: 768px) {
+
+    h1 {
+        font-size: 35px;
+    }
+
+    h2 {
+        font-size: 20px;
+    }
+
+    img {
+        max-width: 100%;
+        height: auto;
+    }
+
+    iframe {
+        max-width: 100%;
+    }
+}
+
+/* Phone responsiveness */
+
+@media (max-width: 480px) {
+
+    body {
+        padding: 10px;
+    }
+
+    h1 {
+        font-size: 26px;
+    }
+
+    h2 {
+        font-size: 16px;
+    }
+
+    p {
+        font-size: 16px;
+        line-height: 1.6;
+    }
+
+    .article-image {
+        width: 100%;
+    }
+
+    .article-image img {
+        width: 100%;
+        height: auto;
+    }
+
+    .map {
+        width: 100%;
+    }
+
+    iframe {
+        width: 100%;
+    }
+}
